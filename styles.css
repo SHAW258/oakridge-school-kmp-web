@@ -1,0 +1,47 @@
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #F4F9F5;
+    font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+}
+
+.loading-screen {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ECF5EE 0%, #F8FBF9 100%);
+    transition: opacity 0.35s ease;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.loading-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background-color: #166534;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 24px rgba(22, 101, 52, 0.22);
+    margin-bottom: 16px;
+}
+
+.loading-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #0E3B23;
+}
+
+.loading-subtitle {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #3D5245;
+}
